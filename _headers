@@ -4,10 +4,16 @@
 /index.html
   Cache-Control: no-cache, must-revalidate
 
-/mortgage-career-discovery
+/cemap-diagnostic
   Cache-Control: no-cache, must-revalidate
 
-/mortgage-career-discovery.html
+/module-rescue
+  Cache-Control: no-cache, must-revalidate
+
+/case-study-clinic
+  Cache-Control: no-cache, must-revalidate
+
+/faq
   Cache-Control: no-cache, must-revalidate
 
 /privacy.html
