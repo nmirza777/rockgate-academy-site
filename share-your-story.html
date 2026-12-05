@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share Your Story | Rockgate Academy</title>
+<meta name="description" content="Share a short testimonial about your experience with Rockgate Academy.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F241F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,440;0,9..144,560;0,9..144,650;1,9..144,440;1,9..144,500&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+  :root{
+    --bg:#F5F1E7; --surface:#FFFFFF; --surface-2:#FBF7EF;
+    --ink:#152420; --ink-strong:#0F241F; --muted:#5C6B62; --line:#E3D9C6;
+    --gold:#B98A46; --gold-deep:#8C6435; --gold-tint:#F1E3CB;
+    --band-bg:#0F241F; --band-ink:#F5F1E7; --band-muted:#B9C4BF; --band-line:rgba(245,241,231,0.16);
+    --shadow: 0 20px 44px -28px rgba(15,36,31,0.38);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0E1512; --surface:#16211C; --surface-2:#131D19;
+      --ink:#ECE7DA; --ink-strong:#F6F1E6; --muted:#9BA89E; --line:#28352D;
+      --gold:#D3A566; --gold-deep:#E4BC85; --gold-tint:#26221A;
+      --shadow: 0 20px 44px -24px rgba(0,0,0,0.55);
+    }
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0; background:var(--bg); color:var(--ink); font-family:"Archivo", Arial, Helvetica, sans-serif; line-height:1.55;}
+  h1,h2{font-family:"Fraunces","Iowan Old Style", Georgia, serif; text-wrap:balance; margin:0; color:var(--ink-strong);}
+  p{margin:0;}
+  a{color:inherit;}
+  img,svg{max-width:100%;}
+  .wrap{max-width:640px; margin-inline:auto; padding-inline:clamp(20px,5vw,56px);}
+  .arch-icon{width:1em;height:1.06em; display:inline-block; vertical-align:-0.12em; fill:currentColor;}
+
+  header.site{padding-block:20px; border-bottom:1px solid var(--line);}
+  header.site .wrap{max-width:640px; display:flex; align-items:center; gap:10px;}
+  .brand{display:flex; align-items:center; gap:10px; text-decoration:none;}
+  .brand .mark{width:32px; height:34px; border-radius:7px; background:var(--band-bg); display:flex; align-items:center; justify-content:center; color:var(--gold); flex:none;}
+  .brand .mark .arch-icon{width:16px; height:17px;}
+  .brand .name{font-family:"Fraunces",serif; font-weight:560; font-size:1.02rem; color:var(--ink-strong);}
+
+  .hero{padding-block:44px 8px;}
+  .eyebrow{display:inline-flex; align-items:center; gap:8px; font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold-deep); font-weight:600;}
+  .hero h1{font-size:clamp(1.7rem,4vw,2.3rem); margin-top:14px;}
+  .lede{max-width:60ch; color:var(--muted); font-size:1.02rem; margin-top:14px;}
+
+  form.testimonial{margin-top:32px; margin-bottom:60px; background:var(--surface); color:var(--ink); border-radius:8px; padding:28px; display:grid; gap:18px; box-shadow:var(--shadow); border:1px solid var(--line);}
+  .field{display:grid; gap:6px;}
+  .field label{font-size:12.5px; font-weight:600; letter-spacing:.02em; color:var(--muted);}
+  .field input, .field select, .field textarea{
+    width:100%; min-width:0;
+    font:inherit; font-size:14.5px; padding:11px 12px; border-radius:4px; border:1px solid var(--line);
+    background:var(--surface-2); color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--gold-deep); outline-offset:1px;}
+  .consent-field{display:flex; gap:10px; align-items:flex-start; cursor:pointer;}
+  .consent-field input{flex:none; width:16px; height:16px; margin-top:2px; accent-color:var(--gold-deep);}
+  .consent-field span{font-size:12.5px; color:var(--muted); line-height:1.5;}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; font-family:"Archivo",sans-serif; font-weight:600; font-size:14.5px; padding:12px 22px; border-radius:3px; text-decoration:none; cursor:pointer; border:1px solid transparent; background:var(--gold); color:#241705; transition:background .15s ease;}
+  .btn:hover{background:var(--gold-deep);}
+  .btn:disabled{opacity:.6; cursor:not-allowed;}
+  [hidden]{display:none !important;}
+  .anchor-sub{font-size:13px; color:var(--muted);}
+
+  footer{padding-block:28px; text-align:center; font-size:12.5px; color:var(--muted);}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="archMark" viewBox="0 0 64 68">
+    <path d="M7 58V29C7 14.64 18.64 3 33 3s26 11.64 26 26v29H7Zm15 0V33c0-6.08 4.92-11 11-11s11 4.92 11 11v25H22Z" fill-rule="evenodd"/>
+  </symbol>
+</svg>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html#top">
+      <span class="mark"><svg class="arch-icon"><use href="#archMark"/></svg></span>
+      <span class="name">Rockgate Academy</span>
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Share your story</span>
+    <h1>Thank you for being part of Rockgate Academy</h1>
+    <p class="lede">A short line from you, in your own words, genuinely helps other learners decide whether coaching is right for them. It takes two minutes, and we'll only ever publish it with your permission.</p>
+
+    <form class="testimonial" id="testimonialForm">
+      <div class="field">
+        <label for="tname">Your first name (as you'd like it shown)</label>
+        <input id="tname" name="name" type="text" placeholder="e.g. Anna" required>
+      </div>
+      <div class="field">
+        <label for="tmodule">Programme or module completed</label>
+        <select id="tmodule" name="module" required>
+          <option value="">Choose one</option>
+          <option>CeMAP 1 / FSRE</option>
+          <option>CeMAP 2</option>
+          <option>CeMAP 3</option>
+          <option>Full CeMAP (Core / Complete Pathway)</option>
+          <option>Module Rescue</option>
+          <option>Case Study Clinic</option>
+          <option>Beyond CeMAP</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tquote">Your testimonial</label>
+        <textarea id="tquote" name="quote" rows="4" placeholder="A sentence or two about your experience with Rockgate Academy" required></textarea>
+      </div>
+      <label class="consent-field">
+        <input type="checkbox" id="tconsent" name="consent" value="Yes" required>
+        <span>I agree that Rockgate Academy can publish this testimonial, with my first name and the programme I completed, on their website and in their marketing materials.</span>
+      </label>
+      <button class="btn" type="submit" id="testimonialSubmit">Submit My Testimonial</button>
+      <p id="testimonialSuccess" class="anchor-sub" hidden>Thank you! Your email app should open now with your testimonial ready to review and send.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    &copy; 2026 Rockgate Academy Ltd &middot; hello@rockgateacademy.co.uk
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var form = document.getElementById('testimonialForm');
+    var success = document.getElementById('testimonialSuccess');
+    var submitBtn = document.getElementById('testimonialSubmit');
+    if (form) {
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var name = document.getElementById('tname').value.trim();
+        var module = document.getElementById('tmodule').value;
+        var quote = document.getElementById('tquote').value.trim();
+        var consent = document.getElementById('tconsent').checked;
+
+        var subject = encodeURIComponent('Testimonial from ' + name);
+        var body = encodeURIComponent(
+          'Name: ' + name + '\n' +
+          'Programme/module: ' + module + '\n' +
+          'Permission to publish: ' + (consent ? 'Yes' : 'No') + '\n\n' +
+          'Testimonial:\n' + quote
+        );
+        window.location.href = 'mailto:hello@rockgateacademy.co.uk?subject=' + subject + '&body=' + body;
+        if (success) success.hidden = false;
+      });
+    }
+  })();
+</script>
+</body>
+</html>
