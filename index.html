@@ -188,6 +188,7 @@
   @media (max-width:760px){ .familiar-grid{grid-template-columns:1fr;} }
   .familiar-card{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:22px 24px;}
   .familiar-card p{font-family:"Fraunces",serif; font-style:italic; color:var(--ink-strong); font-size:1.05rem; line-height:1.45;}
+  .familiar-card .testimonial-attr{margin-top:14px; font-family:"IBM Plex Mono",monospace; font-style:normal; font-size:12px; letter-spacing:.04em; color:var(--gold-deep);}
   .familiar-note{margin-top:28px; font-size:14.5px; color:var(--muted);}
   .familiar-note a{color:var(--gold-deep); text-decoration:underline;}
 
@@ -650,12 +651,16 @@
 
 <div class="wrap"><div class="divider"><div class="line"></div><svg class="arch-icon"><use href="#archMark"/></svg><div class="line"></div></div></div>
 
-<section id="proof" hidden>
+<section id="proof">
   <div class="wrap">
     <span class="eyebrow">Proof</span>
     <h2 style="font-size:clamp(1.7rem,3vw,2.3rem); margin-top:14px;">What learners say</h2>
-    <div class="familiar-grid">
-      <!-- Add up to 3 real testimonials here (first name + module passed), then remove `hidden` from the parent <section id="proof"> above. Never invent testimonials. -->
+    <div class="familiar-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); max-width:640px;">
+      <div class="familiar-card">
+        <p>&ldquo;I have had a great experience with Rockgate Academy while studying for CeMAP. Each session is completely bespoke tailored to what I require to grow my knowledge on each topic. He is patient, knowledgeable and takes his time to make sure that I understand the exams. I would highly recommend to anyone working towards CeMAP to study with Rockgate if you need that little bit of further support.&rdquo;</p>
+        <p class="testimonial-attr">&mdash; ANNA &middot; CEMAP</p>
+      </div>
+      <!-- Add up to 2 more real testimonials here (first name + module passed). Never invent testimonials. -->
     </div>
   </div>
 </section>
