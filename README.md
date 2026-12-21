@@ -14,6 +14,8 @@ Cloudflare Pages watching this repo. Pushing to `main` deploys automatically.
 | `cemap-diagnostic.html` | Free CeMAP Diagnostic landing page (Calendly booking) — Release 3B |
 | `module-rescue.html` | Module Rescue landing page (£345) — Release 3B |
 | `case-study-clinic.html` | CeMAP 3 Case Study Clinic landing page (£175) — Release 3B |
+| `faq.html` | CeMAP Coaching FAQs (`/faq`) — 22-question FAQPage JSON-LD, SEO/AI-search focused |
+| `share-your-story.html` | Unlisted testimonial-submission page (`/share-your-story`) — not linked from nav/footer/sitemap, sent as a direct link to past students |
 | `privacy.html` | Privacy policy (data collection, GDPR rights, ICO contact) |
 | `terms.html` | Terms and conditions (enrolment, cancellation/refunds, IP, liability, complaints) |
 | `naveed-mirza-founder.jpg` | Founder photo, shared with the Rockgate Capital site |
@@ -119,9 +121,10 @@ than people broadly "considering" the career, with a free diagnostic as the one 
   for a sequential A/B test — Headline A weeks 3–7, Headline B weeks 8–12, per brief),
   new "Sound familiar?" and "How it works" sections, 6-card pricing grid (Free
   Diagnostic / Module Rescue £345 "Most popular" / Case Study Clinic £175 / CeMAP Core
-  £1,250 or 3×£425 / Complete Pathway £1,950 / Beyond CeMAP £395), hidden `#proof`
-  section (stays hidden until a real testimonial is added — never fabricate one),
-  founder's first quote replaced, "Three Gates" retitled "Your whole journey" and
+  £1,250 or 3×£425 / Complete Pathway £1,950 / Beyond CeMAP £395), `#proof` section
+  (originally shipped hidden and empty — never fabricate a testimonial; see "Proof
+  section — testimonials" below for when it was unhidden), founder's first quote
+  replaced, "Three Gates" retitled "Your whole journey" and
   reframed around Explore (diagnostic) / Qualify (Rescue, Clinic or Core) / Develop
   (Beyond CeMAP + mentoring), 4 new FAQs added above the existing ones, enquiry form
   gained "Which module?" and "Exam or resit date" fields.
@@ -145,6 +148,23 @@ than people broadly "considering" the career, with a free diagnostic as the one 
 - **Not done, still Naveed's own task**: confirming the £345/£175/£395/3×£425 Monzo
   payment links are created (not embedded in the site — sent manually post-enquiry,
   same pattern as the rest of the site).
+
+### Proof section — testimonials (2026-12-18 to 2026-12-21)
+Post-3B follow-up, not a numbered release: populating the homepage `#proof` section
+("What learners say") that Release 3B shipped hidden and empty.
+- **2026-12-18** — Anna's testimonial (submitted directly to Naveed) published; the
+  `#proof` section was unhidden. Only non-substantive copyedits made to her submitted
+  text (capitalisation of "Rockgate Academy" and "CeMAP", "knowledgable" →
+  "knowledgeable"). Attributed as "ANNA · CEMAP" (full programme, confirmed with
+  Naveed) since she'd completed the full CeMAP qualification.
+- **2026-12-21** — Esra's testimonial added via the `/share-your-story` submission
+  page (see Files table). Attributed as "ESRA · CURRENT STUDENT, CEMAP 2" rather than
+  mirroring Anna's completed-programme style, since her own submitted text says she
+  hasn't finished CeMAP 2 yet — the shorter tag would otherwise risk reading as a pass
+  claim that isn't accurate.
+- One testimonial slot (of the brief's "up to 3") remains open, pending Hari's.
+- Both tested at 375px (zero horizontal overflow) and at desktop width (even
+  multi-column card layout) before deploying.
 
 ### Release 3 — Training, Mentoring & Founder Credibility (not started)
 Original roadmap scope, distinct from Release 3B above. Still outstanding: renaming
