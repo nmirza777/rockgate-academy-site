@@ -166,6 +166,35 @@ Post-3B follow-up, not a numbered release: populating the homepage `#proof` sect
 - Both tested at 375px (zero horizontal overflow) and at desktop width (even
   multi-column card layout) before deploying.
 
+### Infrastructure — www subdomain fix (2026-12-22)
+Not a content/code change — a Cloudflare dashboard configuration fix, so none of it
+shows up as a file in this repo. Documented here since there's nowhere else it would
+be recorded.
+- **Bug**: `https://www.rockgateacademy.co.uk` returned `DNS_PROBE_FINISHED_NXDOMAIN`
+  — there was no DNS record at all for the `www` subdomain, only for the bare apex.
+  This silently broke any ad or social link using the `www` form; caught via a live
+  Facebook ad link (with an `fbclid` tracking param) that visitors couldn't reach.
+- **Fix**, both done manually in the Cloudflare dashboard:
+  1. Added `www.rockgateacademy.co.uk` as a **Pages custom domain** on the
+     `rockgate-academy-site` project — Cloudflare auto-created a proxied
+     `CNAME www → rockgate-academy-site.pages.dev`.
+  2. Added a zone-level **Redirect Rule** (`rockgateacademy.co.uk` → Rules → Redirect
+     Rules → "Redirect from WWW to root" template) that 301s any `https://www.*`
+     request to the apex domain, with "Preserve query string" turned on. Keeps `www`
+     from serving a second live copy of the site (duplicate-content SEO risk, since
+     the sitemap and all canonical URLs are apex-only) and instead just forwards
+     traffic to `rockgateacademy.co.uk`.
+- **Dead end tried first**: a `_redirects` file rule
+  (`https://www.rockgateacademy.co.uk/* https://rockgateacademy.co.uk/:splat 301`)
+  was added and deployed, then reverted — Cloudflare Pages' `_redirects` only supports
+  path-based matching, not hostname-based, so it deployed without error but silently
+  did nothing. The Redirect Rule above is the correct mechanism for a www → apex
+  redirect on Pages.
+- Verified live: the redirect preserves query strings for Google Ads (`gclid`), Bing
+  Ads (`msclkid`), and Facebook/Instagram (`fbclid`) links, over both `http` and
+  `https`, and for the homepage as well as inner landing pages (e.g.
+  `/cemap-diagnostic`).
+
 ### Release 3 — Training, Mentoring & Founder Credibility (not started)
 Original roadmap scope, distinct from Release 3B above. Still outstanding: renaming
 the bespoke case-support section into "Mortgage Adviser Mentoring" with clearer
